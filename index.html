@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nalam Nikhilesh — Frontend Developer</title>
+  <meta name="description" content="Portfolio of Nalam Nikhilesh, Frontend Developer proficient in Python, HTML, CSS, and JavaScript." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Pure-CSS state toggles (zero JavaScript) -->
+  <input type="checkbox" id="theme-toggle" class="state-toggle" aria-label="Toggle light theme" />
+  <input type="checkbox" id="resume-toggle" class="state-toggle" aria-label="Toggle resume modal" />
+
+  <div class="page">
+    <!-- Sticky Top Navigation -->
+    <nav class="top" aria-label="Primary navigation">
+      <div class="in nav-row">
+        <a href="#home" class="brand">Nikhilesh<span>.dev</span></a>
+
+        <input type="checkbox" id="nav-toggle" class="state-toggle" aria-label="Toggle navigation menu" />
+        <label for="nav-toggle" class="burger" aria-label="Toggle navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </label>
+
+        <div id="menu" class="menu">
+          <a href="#home">Home</a>
+          <a href="#about">About Me</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <label for="theme-toggle" class="theme-btn" title="Switch light or dark theme" role="button" tabindex="0">
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </label>
+          <label for="resume-toggle" class="nav-cta" role="button" tabindex="0">Resume</label>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="in hero-grid">
+          <div class="hero-copy">
+            <p class="kicker">HELLO, I AM</p>
+            <h1>Nalam Nikhilesh, <em>Frontend Developer</em></h1>
+            <p class="lead">
+              Proficient in Python, HTML, and CSS with hands-on experience building web applications
+              and practical software solutions. Strong foundation in programming fundamentals and
+              analytical problem-solving, with quick adaptability to emerging tools and technologies.
+            </p>
+            <div class="btns">
+              <label for="resume-toggle" class="btn primary" role="button" tabindex="0">View Resume</label>
+              <a href="resume.html" download="Nalam_Nikhilesh_Resume.html" class="btn ghost">Download Resume</a>
+            </div>
+          </div>
+
+          <div class="photo-wrap">
+            <div class="photo">
+              <img src="profile.jpg" alt="Nalam Nikhilesh" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me, Education & Certifications -->
+      <section id="about" class="sec">
+        <div class="in">
+          <h2>About Me</h2>
+          <p class="sub">
+            Computer Science &amp; Engineering undergraduate focused on building clean, responsive web
+            applications and practical Python-powered software solutions.
+          </p>
+
+          <div class="about">
+            <div class="fact">
+              <div class="num">7.1 / 10</div>
+              <p>B.Tech CSE CGPA at Sasi Institute of Technology and Engineering</p>
+            </div>
+            <div class="fact">
+              <div class="num">2</div>
+              <p>End-to-end projects across web platforms and computer vision</p>
+            </div>
+            <div class="fact">
+              <div class="num">2025</div>
+              <p>Certified in Machine Learning &amp; Artificial Intelligence</p>
+            </div>
+          </div>
+
+          <h3 class="subhead">Education</h3>
+          <ol class="track">
+            <li class="current">
+              <div class="tcard">
+                <span class="yr">2022 to 2026</span>
+                <h4>B.Tech – Computer Science and Engineering</h4>
+                <p>Sasi Institute of Technology and Engineering. CGPA: 7.1/10.</p>
+              </div>
+            </li>
+          </ol>
+
+          <h3 class="subhead">Certifications</h3>
+          <div class="certs">
+            <article class="cert-card">
+              <div>
+                <span class="yr">2025</span>
+                <h4>Machine Learning</h4>
+                <p>Completed certification in Machine Learning fundamentals and applied models.</p>
+              </div>
+              <a href="#contact" class="btn ghost sm" title="Add your Machine Learning certificate URL">Certificate</a>
+            </article>
+            <article class="cert-card">
+              <div>
+                <span class="yr">2025</span>
+                <h4>Artificial Intelligence</h4>
+                <p>Completed certification in Artificial Intelligence concepts and problem-solving.</p>
+              </div>
+              <a href="#contact" class="btn ghost sm" title="Add your Artificial Intelligence certificate URL">Certificate</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="sec">
+        <div class="in">
+          <h2>Skills</h2>
+          <p class="sub">Languages, technologies, tools, and core strengths from my engineering work.</p>
+
+          <div class="group">
+            <h3>Tech skills</h3>
+            <ul class="logos">
+              <li>
+                <span class="logo" style="background: #E34F26; color: #FFFFFF;">H5</span>
+                <span>HTML5</span>
+              </li>
+              <li>
+                <span class="logo" style="background: #1572B6; color: #FFFFFF;">C3</span>
+                <span>CSS3</span>
+              </li>
+              <li>
+                <span class="logo" style="background: #F7DF1E; color: #12162B;">JS</span>
+                <span>JavaScript</span>
+              </li>
+              <li>
+                <span class="logo" style="background: #3776AB; color: #FFFFFF;">Py</span>
+                <span>Python</span>
+              </li>
+              <li>
+                <span class="logo" style="background: #5C3EE8; color: #FFFFFF;">CV</span>
+                <span>OpenCV</span>
+              </li>
+              <li>
+                <span class="logo" style="background: #0D5C75; color: #FFFFFF;">Np</span>
+                <span>NumPy</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="group">
+            <h3>Tools</h3>
+            <ul class="logos">
+              <li>
+                <span class="logo" style="background: #007ACC; color: #FFFFFF;">VS</span>
+                <span>VS Code</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="group">
+            <h3>Soft skills</h3>
+            <ul class="logos">
+              <li>
+                <span class="logo" style="background: #4F46E5; color: #FFFFFF;">GC</span>
+                <span>Good Communication</span>
+              </li>
+              <li>
+                <span class="logo" style="background: #0F8F82; color: #FFFFFF;">PS</span>
+                <span>Problem Solving</span>
+              </li>
+              <li>
+                <span class="logo" style="background: #6366F1; color: #FFFFFF;">TW</span>
+                <span>Teamwork</span>
+              </li>
+              <li>
+                <span class="logo" style="background: #F59E0B; color: #1A1200;">AD</span>
+                <span>Adaptability</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="sec">
+        <div class="in">
+          <h2>Projects</h2>
+          <p class="sub">Practical applications combining computer vision, automation, and responsive frontend design.</p>
+
+          <div id="cards" class="cards two-col">
+            <!-- Project 1 -->
+            <article class="card">
+              <div class="cover" aria-hidden="true">
+                <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#4F46E5" />
+                      <stop offset="100%" stop-color="#14B8A6" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="225" fill="url(#grad1)" />
+                  <rect x="44" y="24" width="312" height="190" rx="12" fill="#F8FAFC" />
+                  <rect x="44" y="24" width="312" height="26" rx="12" fill="#1E293B" />
+                  <rect x="44" y="38" width="312" height="12" fill="#1E293B" />
+                  <circle cx="60" cy="37" r="4" fill="#EF4444" />
+                  <circle cx="73" cy="37" r="4" fill="#F59E0B" />
+                  <circle cx="86" cy="37" r="4" fill="#22C55E" />
+                  <rect x="64" y="64" width="94" height="8" rx="4" fill="#1E293B" />
+                  <rect x="64" y="80" width="136" height="6" rx="3" fill="#94A3B8" />
+                  <rect x="64" y="98" width="84" height="94" rx="8" fill="#E0E7FF" />
+                  <rect x="74" y="108" width="44" height="5" rx="2.5" fill="#4F46E5" />
+                  <rect x="158" y="98" width="84" height="94" rx="8" fill="#CCFBF1" />
+                  <rect x="168" y="108" width="44" height="5" rx="2.5" fill="#0F766E" />
+                  <rect x="252" y="98" width="84" height="94" rx="8" fill="#E2E8F0" />
+                  <rect x="262" y="108" width="44" height="5" rx="2.5" fill="#475569" />
+                </svg>
+              </div>
+              <div class="body">
+                <h3>Helmet Violation &amp; Triple Riding Detection</h3>
+                <p>
+                  Automated traffic surveillance system analyzing live CCTV footage or recorded video
+                  to detect helmetless riding and triple-riding violations on two-wheelers in real time.
+                  Uses YOLO object detection to localize motorcycles, riders, and helmets, paired with
+                  OCR to extract license plate numbers for automated e-challan generation.
+                </p>
+                <div class="stack">
+                  <span>Python</span>
+                  <span>OpenCV</span>
+                  <span>NumPy</span>
+                  <span>YOLO</span>
+                  <span>OCR</span>
+                </div>
+                <div class="btns">
+                  <a href="https://github.com/nalamnikhilesh8-bit" target="_blank" rel="noopener noreferrer" class="btn ghost">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="card">
+              <div class="cover" aria-hidden="true">
+                <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#14B8A6" />
+                      <stop offset="100%" stop-color="#4F46E5" />
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="225" fill="url(#grad2)" />
+                  <rect x="44" y="24" width="312" height="190" rx="12" fill="#F8FAFC" />
+                  <rect x="44" y="24" width="312" height="26" rx="12" fill="#1E293B" />
+                  <rect x="44" y="38" width="312" height="12" fill="#1E293B" />
+                  <circle cx="60" cy="37" r="4" fill="#EF4444" />
+                  <circle cx="73" cy="37" r="4" fill="#F59E0B" />
+                  <circle cx="86" cy="37" r="4" fill="#22C55E" />
+                  <rect x="64" y="64" width="110" height="8" rx="4" fill="#1E293B" />
+                  <rect x="64" y="80" width="144" height="6" rx="3" fill="#94A3B8" />
+                  <rect x="64" y="98" width="84" height="94" rx="8" fill="#CCFBF1" />
+                  <rect x="74" y="108" width="44" height="5" rx="2.5" fill="#0F766E" />
+                  <rect x="158" y="98" width="84" height="94" rx="8" fill="#E0E7FF" />
+                  <rect x="168" y="108" width="44" height="5" rx="2.5" fill="#4F46E5" />
+                  <rect x="252" y="98" width="84" height="94" rx="8" fill="#E2E8F0" />
+                  <rect x="262" y="108" width="44" height="5" rx="2.5" fill="#475569" />
+                </svg>
+              </div>
+              <div class="body">
+                <h3>WaterWatch &amp; First Aid Website</h3>
+                <p>
+                  Independent community water-leak reporting and repair coordination platform helping
+                  residents report suspected leaks, maintenance teams coordinate repairs, and
+                  administrators review service patterns. Features responsive navigation with dedicated
+                  sections across desktop and mobile devices.
+                </p>
+                <div class="stack">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>Python</span>
+                </div>
+                <div class="btns">
+                  <a href="https://github.com/nalamnikhilesh8-bit" target="_blank" rel="noopener noreferrer" class="btn ghost">GitHub</a>
+                  <a href="#contact" class="btn primary">Live Demo</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="sec">
+        <div class="in">
+          <h2>Contact</h2>
+          <p class="sub">Open to Frontend Developer roles and internships. Reach out any time.</p>
+
+          <div class="cwrap">
+            <div class="contact">
+              <a href="mailto:nalamnikhilesh8@gmail.com" class="ccard">
+                <span class="clabel">EMAIL</span>
+                <span class="cval">nalamnikhilesh8@gmail.com</span>
+              </a>
+              <a href="tel:+919398068644" class="ccard">
+                <span class="clabel">PHONE</span>
+                <span class="cval">+91 9398068644</span>
+              </a>
+              <a href="https://www.linkedin.com/in/nalam-nikhilesh-443b00454" target="_blank" rel="noopener noreferrer" class="ccard">
+                <span class="clabel">LINKEDIN</span>
+                <span class="cval">linkedin.com/in/nalam-nikhilesh-443b00454</span>
+              </a>
+              <a href="https://github.com/nalamnikhilesh8-bit" target="_blank" rel="noopener noreferrer" class="ccard">
+                <span class="clabel">GITHUB</span>
+                <span class="cval">github.com/nalamnikhilesh8-bit</span>
+              </a>
+            </div>
+
+            <form id="cf" class="form" action="mailto:nalamnikhilesh8@gmail.com" method="post" enctype="text/plain">
+              <h3>Send a message</h3>
+              <label for="cn">Name</label>
+              <input id="cn" name="Name" type="text" autocomplete="name" placeholder="Your name" required />
+
+              <label for="ce">Email</label>
+              <input id="ce" name="Email" type="email" autocomplete="email" placeholder="you@example.com" required />
+
+              <label for="cm">Message</label>
+              <textarea id="cm" name="Message" placeholder="Write your message..." required></textarea>
+
+              <button type="submit" class="btn primary">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="in">
+        <p>Designed and built for Nalam Nikhilesh &middot; Frontend Developer Portfolio (Pure HTML &amp; CSS).</p>
+      </div>
+    </footer>
+
+    <!-- Pure-CSS Resume Preview Modal -->
+    <div id="resumeModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+      <label for="resume-toggle" class="modal-backdrop" aria-label="Close resume preview"></label>
+      <div class="modal-panel">
+        <div class="modal-head">
+          <h2 id="resumeModalTitle">Resume — Nalam Nikhilesh</h2>
+          <div class="modal-actions">
+            <a href="resume.html" target="_blank" rel="noopener noreferrer" class="btn primary sm">Open Printable View</a>
+            <label for="resume-toggle" class="btn ghost sm" role="button" tabindex="0">Close</label>
+          </div>
+        </div>
+        <div class="resume-sheet">
+          <header class="rs-head">
+            <h1>NALAM NIKHILESH</h1>
+            <p class="rs-role">Frontend Developer</p>
+            <p class="rs-meta">+91 9398068644 &middot; nalamnikhilesh8@gmail.com &middot; <a href="https://www.linkedin.com/in/nalam-nikhilesh-443b00454" target="_blank" rel="noopener noreferrer">LinkedIn</a> &middot; <a href="https://github.com/nalamnikhilesh8-bit" target="_blank" rel="noopener noreferrer">github.com/nalamnikhilesh8-bit</a></p>
+          </header>
+
+          <section class="rs-sec">
+            <h3>Professional Summary</h3>
+            <p>
+              Proficient in Python, HTML, and CSS with hands-on experience building web applications
+              and practical software solutions. Strong foundation in programming fundamentals and
+              analytical problem-solving, with a quick adaptability to emerging tools and technologies.
+            </p>
+          </section>
+
+          <section class="rs-sec">
+            <h3>Technical Skills</h3>
+            <p><strong>Languages:</strong> HTML, CSS, JavaScript, Python</p>
+            <p><strong>Libraries / Vision:</strong> OpenCV, NumPy</p>
+            <p><strong>Tools:</strong> VS Code</p>
+            <p><strong>Soft Skills:</strong> Good Communication, Problem Solving, Teamwork, Adaptability</p>
+          </section>
+
+          <section class="rs-sec">
+            <h3>Projects</h3>
+            <div class="rs-item">
+              <h4>Helmet Violation &amp; Triple Riding Detection Using Machine Learning</h4>
+              <ul>
+                <li>Automated computer vision system analyzing live traffic CCTV footage or recorded video to detect riders without helmets and motorcycles carrying three or more people, extracting license plates for automated e-challan generation.</li>
+                <li>Used YOLO-based object detection to localize motorcycles, riders, and helmets, paired with Optical Character Recognition (OCR) to extract license plate numbers.</li>
+              </ul>
+              <p class="rs-tech"><strong>Technologies:</strong> Python, OpenCV, NumPy</p>
+            </div>
+            <div class="rs-item">
+              <h4>WaterWatch &amp; First Aid Website</h4>
+              <ul>
+                <li>Community water-leak reporting and repair coordination platform helping residents report suspected leaks, maintenance teams coordinate repairs, and administrators review service patterns.</li>
+                <li>Designed and implemented responsive navigation with dedicated sections ensuring smooth navigation across desktop and mobile devices.</li>
+              </ul>
+              <p class="rs-tech"><strong>Technologies:</strong> HTML, CSS, Python</p>
+            </div>
+          </section>
+
+          <section class="rs-sec">
+            <h3>Education</h3>
+            <div class="rs-row">
+              <div>
+                <strong>B.Tech – Computer Science and Engineering</strong><br />
+                <span>Sasi Institute of Technology and Engineering</span>
+              </div>
+              <div class="rs-right">
+                <span>2022 to 2026</span><br />
+                <span>CGPA: 7.1/10</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="rs-sec">
+            <h3>Certifications</h3>
+            <div class="rs-row"><span>Machine Learning</span><span>2025</span></div>
+            <div class="rs-row"><span>Artificial Intelligence</span><span>2025</span></div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

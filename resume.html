@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nalam Nikhilesh — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: 'Manrope', 'Segoe UI', Arial, sans-serif;
+      color: #12162B;
+      background: #F1F5F9;
+      line-height: 1.5;
+      font-size: 14px;
+    }
+    .sheet {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 12px;
+      padding: 36px;
+    }
+    .bar {
+      max-width: 780px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: #475569;
+    }
+    .bar a {
+      color: #4F46E5;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    header {
+      text-align: center;
+      border-bottom: 1.5px solid #CBD5E1;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0; font-size: 24px; letter-spacing: 0.02em; }
+    .role { margin: 2px 0 4px; font-weight: 700; }
+    .meta { margin: 0; color: #475569; font-size: 13px; }
+    section + section { margin-top: 18px; }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border-bottom: 1px solid #CBD5E1;
+      padding-bottom: 4px;
+    }
+    h3 { margin: 0 0 4px; font-size: 14px; }
+    p { margin: 0 0 6px; }
+    ul { margin: 0 0 8px 18px; padding: 0; }
+    .item + .item { margin-top: 12px; }
+    .row { display: flex; justify-content: space-between; gap: 12px; }
+    .row + .row { margin-top: 6px; }
+    .right { text-align: right; color: #334155; }
+    @media print {
+      body { background: #FFFFFF; padding: 0; }
+      .bar { display: none; }
+      .sheet { border: 0; padding: 0; border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <a href="index.html">&larr; Back to Portfolio</a>
+    <span>Press Ctrl+P (Cmd+P on Mac) to save as PDF</span>
+  </div>
+  <main class="sheet">
+    <header>
+      <h1>NALAM NIKHILESH</h1>
+      <p class="role">Frontend Developer</p>
+      <p class="meta">+91 9398068644 &middot; nalamnikhilesh8@gmail.com &middot; <a href="https://www.linkedin.com/in/nalam-nikhilesh-443b00454" target="_blank" rel="noopener noreferrer">LinkedIn</a> &middot; <a href="https://github.com/nalamnikhilesh8-bit" target="_blank" rel="noopener noreferrer">github.com/nalamnikhilesh8-bit</a></p>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Proficient in Python, HTML, and CSS with hands-on experience building web applications
+        and practical software solutions. Strong foundation in programming fundamentals and
+        analytical problem-solving, with a quick adaptability to emerging tools and technologies.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <p><strong>Languages:</strong> HTML, CSS, JavaScript, Python</p>
+      <p><strong>Technologies:</strong> OpenCV, NumPy</p>
+      <p><strong>Tools:</strong> VS Code</p>
+      <p><strong>Soft Skills:</strong> Good Communication, Problem Solving, Teamwork, Adaptability</p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="item">
+        <h3>Helmet Violation &amp; Triple Riding Detection Using Machine Learning</h3>
+        <ul>
+          <li>Automated computer vision system analyzing live traffic CCTV footage or recorded video to detect riders without helmets and motorcycles carrying three or more people, extracting license plates for automated e-challan generation.</li>
+          <li>Used YOLO-based object detection to localize motorcycles, riders, and helmets, paired with Optical Character Recognition (OCR) to extract license plate numbers from violators.</li>
+        </ul>
+        <p><strong>Technologies:</strong> Python, OpenCV, NumPy</p>
+      </div>
+      <div class="item">
+        <h3>WaterWatch &amp; First Aid Website</h3>
+        <ul>
+          <li>Community water-leak reporting and repair coordination platform helping residents report suspected leaks, maintenance teams coordinate repairs, and administrators review service patterns.</li>
+          <li>Designed and implemented responsive navigation with dedicated sections ensuring smooth navigation across desktop and mobile devices.</li>
+        </ul>
+        <p><strong>Technologies:</strong> HTML, CSS, Python</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="row">
+        <div>
+          <strong>B.Tech – Computer Science and Engineering</strong><br />
+          <span>Sasi Institute of Technology and Engineering</span>
+        </div>
+        <div class="right">
+          <span>2022 to 2026</span><br />
+          <span>CGPA: 7.1/10</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <div class="row"><span>Machine Learning</span><span>2025</span></div>
+      <div class="row"><span>Artificial Intelligence</span><span>2025</span></div>
+    </section>
+  </main>
+</body>
+</html>
